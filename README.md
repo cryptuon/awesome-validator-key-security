@@ -26,6 +26,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Validator clients with slashing protection
 
+- [Grandine](https://github.com/grandinetech/grandine) - Ethereum consensus client in Rust with built-in EIP-3076 slashing protection interchange and Web3Signer remote signer support.
 - [Lighthouse](https://github.com/sigp/lighthouse) - Ethereum consensus client in Rust whose validator client keeps an EIP-3076 slashing protection database and can use Web3Signer.
 - [Lodestar](https://github.com/ChainSafe/lodestar) - Ethereum consensus client in TypeScript, with a validator client that supports slashing protection interchange and remote signers.
 - [Nimbus](https://github.com/status-im/nimbus-eth2) - Ethereum consensus client in Nim, with built-in slashing protection and remote signer support.
